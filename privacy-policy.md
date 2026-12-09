@@ -3,8 +3,6 @@ layout: page
 title: Privacy Policy
 ---
 
-<h1>Privacy Policy</h1>
-
 <p><strong>Last updated: December 2026</strong></p>
 
 <p>At PeriodWise, we respect your privacy and are committed to being transparent about how information may be handled when you use our website, app, tools, and resources.</p>
