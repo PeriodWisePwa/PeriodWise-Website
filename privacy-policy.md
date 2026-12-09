@@ -1,7 +1,7 @@
 ---
-
-layout: page<br />title: Privacy Policy
-
+layout: page
+title: Privacy Policy
+---
 
 Privacy Policy
 
