@@ -1,7 +1,9 @@
 ---
-layout: page
-title: Privacy Policy
+
+layout: page<br />title: Privacy Policy
+
 ---
+Privacy Policy
 
 Last updated: December 202I6
 
